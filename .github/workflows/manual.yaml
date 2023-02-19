@@ -1,0 +1,6 @@
+on:
+  workflow_call:
+
+jobs:
+  test:
+    uses: huseyinbabl/awesome-gh-actions/.github/workflows/start.yaml@main
